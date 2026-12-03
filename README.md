@@ -2,6 +2,8 @@
 
 Foodie is a recipe app built with **React Native** and **Expo**. Users can browse recipes by category, open detailed recipe pages, save favorites and manage their own recipes.
 
+**Live web demo:** https://alish345.github.io/foodie-app/
+
 ## Features
 
 - **Main feed** with a horizontal bar of 12+ recipe categories (Beef, Chicken, Dessert, Lamb, Pasta, Pork, Seafood, Side, Starter, Vegan, Vegetarian, Breakfast).
@@ -23,6 +25,8 @@ Foodie is a recipe app built with **React Native** and **Expo**. Users can brows
 - Recipe data from the free [TheMealDB API](https://www.themealdb.com/api.php)
 
 ## Run the app
+
+**Web (no installation):** open https://alish345.github.io/foodie-app/
 
 **Snack Expo:** open [snack.expo.dev](https://snack.expo.dev), choose *Import git repository* and paste the URL of this repository.
 
