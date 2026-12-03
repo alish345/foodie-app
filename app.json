@@ -12,6 +12,9 @@
       "adaptiveIcon": {
         "backgroundColor": "#FFF8F1"
       }
+    },
+    "experiments": {
+      "baseUrl": "/foodie-app"
     }
   }
 }
